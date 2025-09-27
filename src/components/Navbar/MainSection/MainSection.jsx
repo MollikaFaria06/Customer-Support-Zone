@@ -12,7 +12,6 @@ const MainSection = ({ taskTickets, setTaskTickets, resolvedTickets, setResolved
       .then(data => setAllTickets(data));
   }, []);
 
-  
   const handleClickTicket = (ticket) => {
     if (!taskTickets.find(t => t.id === ticket.id) && !resolvedTickets.find(t => t.id === ticket.id)) {
       setTaskTickets(prev => [...prev, ticket]);
@@ -28,23 +27,25 @@ const MainSection = ({ taskTickets, setTaskTickets, resolvedTickets, setResolved
   };
 
   return (
-    <div className="flex gap-6 p-4 mr-10">
-    
+    <div className="flex flex-col-reverse lg:flex-row gap-6 p-4">
+      
+     
       <div className="flex-1">
         <TicketCards tickets={allTickets} onClickTicket={handleClickTicket} />
       </div>
 
-      <div className="w-1/3 space-y-6">
-        <h2 className="font-extrabold text-3xl mb-4">Task Status</h2>
+      <div className="w-full lg:w-1/3 space-y-6 mb-6 lg:mb-0">
+       
+        <h2 className="font-extrabold text-2xl sm:text-3xl mb-4">Task Status</h2>
         {taskTickets.length === 0 ? (
-          <p className="text-white">Select a ticket to add to Task Status</p>
+          <p className="text-white text-sm sm:text-base">Select a ticket to add to Task Status</p>
         ) : (
           <div className="space-y-4">
             {taskTickets.map(ticket => (
               <div key={ticket.id} className="border bg-white text-black rounded-xl p-4 shadow hover:shadow-md">
-                <p className="font-bold text-lg mb-2">{ticket.title}</p>
+                <p className="font-bold text-lg sm:text-xl mb-2">{ticket.title}</p>
                 <button
-                  className="mt-2 w-full px-3 py-2 bg-green-500 text-white font-semibold rounded hover:bg-green-600"
+                  className="mt-2 w-full px-3 py-2 bg-green-500 text-white font-semibold rounded hover:bg-green-600 text-sm sm:text-base"
                   onClick={() => handleCompleteTicket(ticket)}
                 >
                   Complete
@@ -54,14 +55,15 @@ const MainSection = ({ taskTickets, setTaskTickets, resolvedTickets, setResolved
           </div>
         )}
 
-        <h2 className="font-extrabold text-3xl mt-6 mb-4">Resolved Task</h2>
+       
+        <h2 className="font-extrabold text-2xl sm:text-3xl mt-6 mb-4">Resolved Task</h2>
         {resolvedTickets.length === 0 ? (
-          <p className="text-white">No resolved tasks yet.</p>
+          <p className="text-white text-sm sm:text-base">No resolved tasks yet.</p>
         ) : (
           <div className="space-y-4">
             {resolvedTickets.map(ticket => (
-              <div key={ticket.id} className="border bg-white rounded-xl p-4 text-lg shadow text-black font-semibold">
-                <p className="font-bold text-lg mb-2">{ticket.title}</p>
+              <div key={ticket.id} className="border bg-white rounded-xl p-4 text-lg sm:text-xl shadow text-black font-semibold">
+                <p className="font-bold text-lg sm:text-xl mb-2">{ticket.title}</p>
                 <h2 className="text-green-600">✅ Completed</h2>
               </div>
             ))}
