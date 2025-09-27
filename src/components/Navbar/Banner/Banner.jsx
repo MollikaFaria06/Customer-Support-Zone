@@ -1,17 +1,20 @@
+import vector1 from "../../../assets/vector1.png";
+
 const Banner = ({ inProgressCount, resolvedCount }) => {
   return (
     <div className="w-full py-12">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mx-10">
-      
+
+        
         <div className="relative h-60 rounded-xl overflow-hidden shadow-lg">
           <div className="flex h-full w-full">
             <img
-              src="/src/assets/vector1.png"
+              src={vector1}
               alt="In Progress"
               className="w-1/2 h-full object-cover"
             />
             <img
-              src="/src/assets/vector1.png"
+              src={vector1}
               alt="In Progress Mirrored"
               className="w-1/2 h-full object-cover transform scale-x-[-1]"
             />
@@ -25,16 +28,16 @@ const Banner = ({ inProgressCount, resolvedCount }) => {
           </div>
         </div>
 
-        
+       
         <div className="relative h-60 rounded-xl overflow-hidden shadow-lg">
           <div className="flex h-full w-full">
             <img
-              src="/src/assets/vector1.png"
+              src={vector1}
               alt="Resolved"
               className="w-1/2 h-full object-cover"
             />
             <img
-              src="/src/assets/vector1.png"
+              src={vector1}
               alt="Resolved Mirrored"
               className="w-1/2 h-full object-cover transform scale-x-[-1]"
             />
@@ -47,6 +50,7 @@ const Banner = ({ inProgressCount, resolvedCount }) => {
             </div>
           </div>
         </div>
+
       </div>
     </div>
   );

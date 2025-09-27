@@ -65,10 +65,10 @@ Children can communicate changes upward via callback functions.
  --> 
  1. React handles events very similarly to HTML, but with some key differences:
 
+
 CamelCase is used for event names instead of lowercase.
 
-HTML: <button onclick="handleClick()">Click</button>
-
+HTML: <button onClick="handleClick()">Click</button>
 React: <button onClick={handleClick}>Click</button>
 
 You pass a function instead of a string of code.
