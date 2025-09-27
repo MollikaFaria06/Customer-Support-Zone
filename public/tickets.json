@@ -4,134 +4,134 @@
     "title": "Login issue",
     "description": "User cannot log in with correct credentials.",
     "customer": "John Doe",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "Open",
-    "createdAt": "2025-09-01T09:30:00Z"
+    "createdAt": "01/2025/09"
   },
   {
     "id": 2,
     "title": "Payment gateway error",
     "description": "Checkout fails when using credit card.",
     "customer": "Alice Smith",
-    "priority": "Critical",
-    "status": "In Progress",
-    "createdAt": "2025-09-02T11:15:00Z"
+    "priority": "Medium Priority",
+    "status": "In-Progress",
+    "createdAt": "02/2025/09"
   },
   {
     "id": 3,
     "title": "Slow dashboard loading",
     "description": "Dashboard takes over 20 seconds to load.",
     "customer": "TechWorld Inc.",
-    "priority": "Medium",
+    "priority": "Medium Priority",
     "status": "Open",
-    "createdAt": "2025-09-03T14:00:00Z"
+    "createdAt": "03/2025/09"
   },
   {
     "id": 4,
     "title": "Email not sending",
     "description": "Automated emails are not being delivered to customers.",
     "customer": "Mark Lee",
-    "priority": "High",
-    "status": "Resolved",
-    "createdAt": "2025-09-04T10:25:00Z"
+    "priority": "High Priority",
+    "status": "In-Progress",
+    "createdAt": "04/2025/09"
   },
   {
     "id": 5,
     "title": "Mobile app crash",
     "description": "App crashes when accessing profile page on Android.",
     "customer": "GreenSoft Ltd.",
-    "priority": "Critical",
-    "status": "In Progress",
-    "createdAt": "2025-09-05T16:45:00Z"
+    "priority": "High Priority",
+    "status": "In-Progress",
+    "createdAt": "05/2025/09"
   },
   {
     "id": 6,
     "title": "Broken image links",
     "description": "Several product images are missing on homepage.",
     "customer": "Emma Brown",
-    "priority": "Low",
+    "priority": "Low Priority",
     "status": "Open",
-    "createdAt": "2025-09-06T08:20:00Z"
+    "createdAt": "06/2025/09"
   },
   {
     "id": 7,
     "title": "Password reset not working",
     "description": "Users cannot reset their password via email link.",
     "customer": "Michael Johnson",
-    "priority": "High",
-    "status": "Closed",
-    "createdAt": "2025-09-07T12:10:00Z"
+    "priority": "High Priority",
+    "status": "In-Progress",
+    "createdAt": "07/2025/09"
   },
   {
     "id": 8,
     "title": "Search function bug",
     "description": "Search results are not filtering correctly.",
     "customer": "CodeX Agency",
-    "priority": "Medium",
-    "status": "Resolved",
-    "createdAt": "2025-09-08T13:55:00Z"
+    "priority": "Medium Priority",
+    "status": "In-Progress",
+    "createdAt": "08/2025/09"
   },
   {
     "id": 9,
     "title": "Order confirmation missing",
     "description": "Customers are not receiving order confirmation emails.",
     "customer": "Sophia Taylor",
-    "priority": "High",
-    "status": "In Progress",
-    "createdAt": "2025-09-09T18:30:00Z"
+    "priority": "High Priority",
+    "status": "In-Progress",
+    "createdAt": "09/2025/09"
   },
   {
     "id": 10,
     "title": "UI glitch on profile page",
     "description": "Profile page layout breaks on smaller screens.",
     "customer": "Bright Solutions",
-    "priority": "Low",
+    "priority": "Low Priority",
     "status": "Open",
-    "createdAt": "2025-09-10T09:05:00Z"
+    "createdAt": "10/2025/09"
   },
   {
     "id": 11,
     "title": "Data sync issue",
     "description": "Data between web and mobile app not syncing.",
     "customer": "David Wilson",
-    "priority": "Critical",
+    "priority": "High Priority",
     "status": "Open",
-    "createdAt": "2025-09-11T15:40:00Z"
+    "createdAt": "11/2025/09"
   },
   {
     "id": 12,
     "title": "Notification delays",
     "description": "Push notifications are delayed by several minutes.",
     "customer": "Lara White",
-    "priority": "Medium",
-    "status": "Closed",
-    "createdAt": "2025-09-12T17:25:00Z"
+    "priority": "Medium Priority",
+    "status": "In-Progress",
+    "createdAt": "12/2025/09"
   },
   {
     "id": 13,
     "title": "File upload failure",
     "description": "PDF files larger than 5MB fail to upload.",
     "customer": "NextGen Tech",
-    "priority": "High",
+    "priority": "High Priority",
     "status": "Open",
-    "createdAt": "2025-09-13T11:50:00Z"
+    "createdAt": "13/2025/09"
   },
   {
     "id": 14,
     "title": "Analytics report error",
     "description": "Monthly report shows incorrect revenue data.",
     "customer": "Olivia Martin",
-    "priority": "Critical",
-    "status": "In Progress",
-    "createdAt": "2025-09-14T19:10:00Z"
+    "priority": "High Priority",
+    "status": "In-Progress",
+    "createdAt": "14/2025/09"
   },
   {
     "id": 15,
     "title": "Live chat not connecting",
     "description": "Customer support chat fails to connect to agents.",
     "customer": "FutureWave Co.",
-    "priority": "High",
+    "priority": "Low Priority",
     "status": "Open",
-    "createdAt": "2025-09-15T20:00:00Z"
+    "createdAt": "15/2025/09"
   }
 ]

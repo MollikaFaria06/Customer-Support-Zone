@@ -1,6 +1,6 @@
 function Banner() {
   return (
-    <div className="w-full py-12 px-6">
+    <div className="w-full py-12">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
        
         <div className="relative h-60 rounded-xl overflow-hidden shadow-lg">
