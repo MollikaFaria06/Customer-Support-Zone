@@ -68,8 +68,8 @@ Children can communicate changes upward via callback functions.
 
 CamelCase is used for event names instead of lowercase.
 
-HTML: <button onClick="handleClick()">Click</button>
-React: <button onClick={handleClick}>Click</button>
+HTML:  onClick="handleClick()"
+React: onClick={handleClick}
 
 You pass a function instead of a string of code.
 
